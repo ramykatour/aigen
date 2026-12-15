@@ -4,7 +4,7 @@ A modern CLI tool to scaffold high-performance AI chatbot apps.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node Version](https://img.shields.io/node/v/aigenx.svg)](https://nodejs.org/)
-[![Build](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/ramykatour/aigenx)
+[![Build](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/ramykatour/aigen)
 
 ## ✨ Features
 
@@ -30,8 +30,10 @@ npx aigenx create my-app
 
 ```bash
 npm install -g aigenx
-aigenx create my-app
+aigen create my-app
 ```
+
+The npm package is called `aigenx`, but the command it installs is `aigen` (the package's `bin` entry), so `npx aigenx ...` works and the global command is `aigen ...`.
 
 ## 🚀 Quick Start
 
@@ -173,8 +175,8 @@ my-chat-app/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/ramykatour/aigenx.git
-cd aigenx
+git clone https://github.com/ramykatour/aigen.git
+cd aigen
 ```
 
 2. Install dependencies:
@@ -192,7 +194,7 @@ npm link
 4. Test locally:
 
 ```bash
-aigenx create test-app
+aigen create test-app
 ```
 
 ### Project Structure
@@ -353,9 +355,9 @@ MIT © [ramykatour](https://github.com/ramykatour)
 
 ## 📞 Support
 
-- GitHub: https://github.com/ramykatour/aigenx
+- GitHub: https://github.com/ramykatour/aigen
 - Email: ramymouner@hotmail.com
-- Issues: https://github.com/ramykatour/aigenx/issues
+- Issues: https://github.com/ramykatour/aigen/issues
 
 ---
 
